@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: musicas-search-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: YOUTUBE_API_KEYS
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
